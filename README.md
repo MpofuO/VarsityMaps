@@ -32,6 +32,21 @@
 
 Administrator roles are approval- and invitation-gated by design, so they are shown in the [walkthrough](#the-journey-from-visitor-to-navigator) below. If you would like a guided tour of the admin side, get in touch.
 
+### Explore every role
+
+System administrator roles can't be registered from the site, so the app ships with seeded demo accounts. All use the password `Pass@123`.
+
+| Role | Email | What you can try |
+|---|---|---|
+| System Admin | `sysadmin@vmaps.com` | Approve or reject institution applications, manage location lookups |
+| University Admin | `uniadmin.ufs@vmaps.com` | Manage campuses, invite campus admins |
+| Campus Admin | `campusadmin.bfn@vmaps.com` | Build the campus: buildings, entrances, parking, paths, closures |
+| Standard User | `standard.ufs@vmaps.com` | Search, route and navigate |
+
+UCT and Rhodes have the same set (`uniadmin.uct@`, `campusadmin.upper@`, `standard.uct@`, `uniadmin.ru@`, `campusadmin.gtown@`, `standard.ru@`, all `@vmaps.com`).
+
+These are shared demo accounts on a public site, so expect data to change as others explore, and don't enter personal information. If you register your own student account, a temporary-email service is fine.
+
 ---
 
 ## Why Varsity Maps?
